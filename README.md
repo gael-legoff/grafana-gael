@@ -48,6 +48,9 @@ socket = /var/snap/grafana-gael/current/grafana.sock
 
 To use Grafana visit http://localhost:3000/
 
+**2026-11-29**
+* v13.3.2 available on amd64
+
 **2026-11-14**
 * v13.3.1 available on amd64
 
